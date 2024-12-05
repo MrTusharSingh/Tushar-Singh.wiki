@@ -1,5 +1,5 @@
-![logo](https://github.com/MrTusharSingh/Tushar-singh/blob/main/coffee-laptop-3840x2160-13640%20(1).png)
 
+![coffee-laptop-3840x2160-13640 (1)](https://github.com/user-attachments/assets/bc8459e3-5e1d-44b9-b3e5-fd72ec35e8d4)
 <h1 align="center">Hi 👋, I'm Tushar Singh</h1>
 <h3 align="center">A passionate Data scientists from India</h3>
 
